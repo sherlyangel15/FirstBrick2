@@ -12,14 +12,18 @@ import React, { useState, useEffect } from 'react';
  * Stage 5: Architectural reveal & zoom with central brand FIRST BRICK in Deep Navy, overlay smoothly exits
  */
 export default function IntroAnimation({ onComplete }) {
-  const [stage, setStage] = useState(1);
+  const [stage, setStage] = useState(() => {
+    if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return 5;
+    }
+    return 1;
+  });
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const prefersReducedMotion = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (prefersReducedMotion) {
-      setStage(5);
       const timer = setTimeout(() => {
         setVisible(false);
         if (onComplete) onComplete();

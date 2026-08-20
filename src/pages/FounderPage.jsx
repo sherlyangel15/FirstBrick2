@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, Award, Briefcase, GraduationCap, CheckCircle } from 'lucide-react';
+import { ArrowUpRight, Award, Briefcase, GraduationCap, Shield, Compass } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import PagePagination from '../components/PagePagination';
 
@@ -12,20 +12,31 @@ export default function FounderPage() {
     },
     {
       icon: Briefcase,
-      title: '7+ Years Practical Experience',
+      title: '7+ Years Practical Construction & Site Experience',
       desc: 'Hands-on site experience across residential construction, estimation, quantity surveying, and billing.',
     },
     {
+      icon: Compass,
+      title: 'Site Execution & Coordination',
+      desc: 'Direct daily oversight of masonry, RCC works, material quality, and subcontractor coordination on-site.',
+    },
+    {
       icon: Award,
-      title: 'Systemized Project Governance',
-      desc: 'Specialized in bridging theoretical civil engineering with practical site execution and cost control.',
+      title: 'Quantity Surveying & Billing',
+      desc: 'Specialized in BOQ preparation, measurement verification, rate analysis, and transparent cost governance.',
+    },
+    {
+      icon: Shield,
+      title: 'Engineering-Based Planning',
+      desc: 'Bridging theoretical engineering with practical ground execution to prevent schedule delays and budget variations.',
     },
   ];
 
   return (
     <div style={{ paddingTop: '140px', minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
       <div>
-        {/* Header */}
+        
+        {/* Page Header */}
         <section className="section architectural-bg-grid" style={{ backgroundColor: 'var(--color-bg)', paddingBottom: '60px' }}>
           <div className="container">
             <span className="section-tag">FOUNDER PROFILE</span>
@@ -53,7 +64,7 @@ export default function FounderPage() {
           <div className="container">
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '60px', alignItems: 'flex-start' }}>
               
-              {/* Quote Card */}
+              {/* Founder Statement Card */}
               <div className="editorial-card" style={{ backgroundColor: 'var(--color-navy)', color: 'var(--color-white)', padding: '48px' }}>
                 <span style={{ fontSize: '0.75rem', color: 'var(--color-orange)', letterSpacing: '0.18em', fontWeight: 700, textTransform: 'uppercase' }}>
                   FOUNDER STATEMENT
@@ -62,7 +73,7 @@ export default function FounderPage() {
                 <blockquote
                   style={{
                     fontFamily: 'var(--font-heading)',
-                    fontSize: '1.5rem',
+                    fontSize: '1.6rem',
                     fontStyle: 'italic',
                     margin: '24px 0',
                     lineHeight: 1.4,
@@ -74,9 +85,19 @@ export default function FounderPage() {
                   “Not only first brick, last brick also.”
                 </blockquote>
                 
-                <p style={{ fontSize: '0.94rem', color: 'rgba(255, 255, 255, 0.75)', lineHeight: 1.6 }}>
+                <p style={{ fontSize: '0.96rem', color: 'rgba(255, 255, 255, 0.8)', lineHeight: 1.65, marginBottom: '24px' }}>
                   For us, the first brick represents the beginning of a project, while the last brick represents our responsibility to see the project through to completion.
                 </p>
+
+                <div style={{ borderTop: '1px solid rgba(255, 255, 255, 0.15)', paddingTop: '20px' }}>
+                  <p style={{ fontSize: '0.85rem', color: 'var(--color-orange)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                    KEY CREDENTIALS
+                  </p>
+                  <p style={{ fontSize: '1rem', color: '#FFF', fontWeight: 600, marginTop: '6px' }}>
+                    • Diploma in Civil Engineering<br />
+                    • 7+ Years Practical Construction & Site Experience
+                  </p>
+                </div>
               </div>
 
               {/* Biography & Practical Experience */}
@@ -90,7 +111,7 @@ export default function FounderPage() {
                 </p>
 
                 <p style={{ fontSize: '1.05rem', color: 'var(--color-text-muted)', lineHeight: 1.75, marginBottom: '32px' }}>
-                  Aravinth established First Brick to offer clients a transparent and structured construction journey. By combining rigorous pre-construction planning with daily site coordination, he ensures every residential and commercial project is delivered with structural integrity and budget clarity.
+                  Aravinth established First Brick with the objective of bringing a more professional, transparent and engineering-oriented approach to building construction. Rather than treating construction as simply a collection of individual works, he approaches every project as a complete system where planning, cost, materials, manpower, quality and time work together seamlessly.
                 </p>
 
                 {/* Professional Highlights Grid */}
@@ -116,7 +137,7 @@ export default function FounderPage() {
                 </div>
 
                 <Link to="/contact" className="btn-primary">
-                  START A CONVERSATION
+                  DISCUSS YOUR PROJECT WITH ARAVINTH
                   <ArrowUpRight size={18} />
                 </Link>
               </div>

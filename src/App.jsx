@@ -6,7 +6,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import IntroAnimation from './components/IntroAnimation';
 
-// 12 Individual Dedicated Pages
+// 13 Individual Dedicated Pages
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import FounderPage from './pages/FounderPage';
@@ -19,6 +19,7 @@ import CommitmentPage from './pages/CommitmentPage';
 import CredentialsPage from './pages/CredentialsPage';
 import TermsPage from './pages/TermsPage';
 import ContactPage from './pages/ContactPage';
+import BackCoverPage from './pages/BackCoverPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -63,6 +64,7 @@ export default function App() {
           <Route path="/credentials" element={<CredentialsPage />} />
           <Route path="/terms" element={<TermsPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/back-cover" element={<BackCoverPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </div>

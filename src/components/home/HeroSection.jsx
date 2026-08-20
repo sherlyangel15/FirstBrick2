@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, ChevronDown, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, ChevronDown } from 'lucide-react';
 
 export default function HeroSection() {
   return (

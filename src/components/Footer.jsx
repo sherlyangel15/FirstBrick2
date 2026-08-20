@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Globe, ArrowUpRight } from 'lucide-react';
+import { MapPin, Phone, Mail, Globe } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -157,7 +157,8 @@ export default function Footer() {
                 { name: 'Client Commitment', path: '/commitment' },
                 { name: 'Company Credentials', path: '/credentials' },
                 { name: 'Terms & Conditions', path: '/terms' },
-                { name: 'Back Cover / Contact', path: '/contact' },
+                { name: 'Contact Us', path: '/contact' },
+                { name: 'Back Cover Statement', path: '/back-cover' },
               ].map((item) => (
                 <li key={item.name}>
                   <Link

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 
-export const PAGE_ROUTES = [
+const PAGE_ROUTES = [
   { path: '/', label: 'Cover / Home', short: 'COVER' },
   { path: '/about', label: 'About First Brick', short: 'ABOUT' },
   { path: '/founder', label: 'Founder Profile', short: 'FOUNDER' },

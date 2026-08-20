@@ -6,17 +6,18 @@ import { ArrowUpRight } from 'lucide-react';
 
 export default function HomePage() {
   const directoryPages = [
-    { title: 'About First Brick', path: '/about', desc: 'Studio origin, philosophy & engineering vision.' },
-    { title: 'Founder Profile', path: '/founder', desc: 'Aravinth Jaganathan profile & leadership.' },
-    { title: 'Our Services', path: '/services', desc: 'Construction, engineering & management.' },
-    { title: 'Our Process', path: '/process', desc: '8-stage civil execution roadmap.' },
-    { title: 'Why First Brick', path: '/why-first-brick', desc: '6 key studio differentiators & site focus.' },
-    { title: 'Project Capabilities', path: '/capabilities', desc: 'Villas, commercial builds & quantity surveying.' },
-    { title: 'Quality & Approach', path: '/quality', desc: 'IS code compliance & concrete cube testing.' },
-    { title: 'Client Commitment', path: '/commitment', desc: 'Transparency & accountability charter.' },
-    { title: 'Company Credentials', path: '/credentials', desc: 'Licenses & structural certifications.' },
-    { title: 'Terms & Conditions', path: '/terms', desc: 'Contractual terms & warranty guidelines.' },
-    { title: 'Contact Studio', path: '/contact', desc: 'Salem TN headquarters & project inquiry.' },
+    { num: '02', title: 'About First Brick', path: '/about', desc: 'Studio origin, philosophy & engineering vision.' },
+    { num: '03', title: 'Founder Profile', path: '/founder', desc: 'Aravinth Jaganathan profile & leadership.' },
+    { num: '04', title: 'Our Services', path: '/services', desc: 'Construction, engineering & project management.' },
+    { num: '05', title: 'Our Process', path: '/process', desc: 'Systematic civil execution roadmap & timeline.' },
+    { num: '06', title: 'Why First Brick', path: '/why-first-brick', desc: '5 core principles & engineering advantages.' },
+    { num: '07', title: 'Project Capabilities', path: '/capabilities', desc: 'Individual houses, villas, commercial & surveying.' },
+    { num: '08', title: 'Quality & Approach', path: '/quality', desc: 'Material selection & 8-stage construction approach.' },
+    { num: '09', title: 'Client Commitment', path: '/commitment', desc: 'Transparency & accountability charter.' },
+    { num: '10', title: 'Company Credentials', path: '/credentials', desc: 'Official business records & particulars.' },
+    { num: '11', title: 'Terms & Conditions', path: '/terms', desc: 'Contractual terms, payments & handover scope.' },
+    { num: '12', title: 'Contact Us', path: '/contact', desc: 'Salem TN headquarters & project enquiry form.' },
+    { num: '13', title: 'Back Cover Statement', path: '/back-cover', desc: 'Final brand statement & closing overview.' },
   ];
 
   return (
@@ -33,14 +34,17 @@ export default function HomePage() {
                 fontSize: 'clamp(2.2rem, 3.5vw, 3.5rem)',
                 fontWeight: 800,
                 color: 'var(--color-navy)',
-                marginBottom: '40px',
+                marginBottom: '16px',
               }}
             >
               EXPLORE INDIVIDUAL <span className="text-orange">PAGES.</span>
             </h2>
+            <p style={{ fontSize: '1.1rem', color: 'var(--color-text-muted)', marginBottom: '40px', maxWidth: '680px' }}>
+              First Brick by Aravinth Jaganathan operates from concept to completion. Browse the 13 dedicated studio pages below:
+            </p>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
-              {directoryPages.map((page, idx) => (
+              {directoryPages.map((page) => (
                 <Link
                   key={page.path}
                   to={page.path}
@@ -55,7 +59,7 @@ export default function HomePage() {
                 >
                   <div>
                     <span style={{ fontSize: '0.8rem', color: 'var(--color-orange)', fontWeight: 800, fontFamily: 'var(--font-heading)' }}>
-                      0{idx + 2} //
+                      PAGE {page.num} //
                     </span>
                     <h3 style={{ fontSize: '1.2rem', fontFamily: 'var(--font-heading)', color: 'var(--color-navy)', margin: '8px 0 4px 0' }}>
                       {page.title}

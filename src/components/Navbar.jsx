@@ -19,9 +19,11 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  useEffect(() => {
+  const [prevLocation, setPrevLocation] = useState(location.pathname);
+  if (prevLocation !== location.pathname) {
+    setPrevLocation(location.pathname);
     setMobileMenuOpen(false);
-  }, [location]);
+  }
 
   const desktopPrimaryNav = [
     { name: 'Cover', path: '/' },
@@ -33,7 +35,7 @@ export default function Navbar() {
     { name: 'Contact', path: '/contact' },
   ];
 
-  const all12Pages = [
+  const all13Pages = [
     { name: 'Cover / Home', path: '/', num: '01' },
     { name: 'About First Brick', path: '/about', num: '02' },
     { name: 'Founder Profile', path: '/founder', num: '03' },
@@ -45,7 +47,8 @@ export default function Navbar() {
     { name: 'Client Commitment', path: '/commitment', num: '09' },
     { name: 'Company Credentials', path: '/credentials', num: '10' },
     { name: 'Terms & Conditions', path: '/terms', num: '11' },
-    { name: 'Back Cover / Contact', path: '/contact', num: '12' },
+    { name: 'Contact Us', path: '/contact', num: '12' },
+    { name: 'Back Cover Statement', path: '/back-cover', num: '13' },
   ];
 
   return (
@@ -183,11 +186,11 @@ export default function Navbar() {
       >
         <div style={{ maxWidth: '900px', margin: '0 auto', width: '100%' }}>
           <p style={{ fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-orange)', fontWeight: 700, marginBottom: '24px' }}>
-            INDIVIDUAL PAGES DIRECTORY (12 ROUTES)
+            INDIVIDUAL PAGES DIRECTORY (13 PAGES)
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px', marginBottom: '40px' }}>
-            {all12Pages.map((page) => {
+            {all13Pages.map((page) => {
               const isActive = location.pathname === page.path;
               return (
                 <Link
@@ -221,7 +224,7 @@ export default function Navbar() {
               <MapPin size={16} color="#FF5A14" /> Salem, Tamil Nadu, India
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <Mail size={16} color="#FF5A14" /> contact@firstbrick.in
+              <Mail size={16} color="#FF5A14" /> Email: To be added
             </div>
           </div>
         </div>

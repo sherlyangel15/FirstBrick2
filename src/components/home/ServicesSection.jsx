@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Building2, Compass, ShieldCheck, Check } from 'lucide-react';
+import { ArrowUpRight, Check } from 'lucide-react';
 
 export default function ServicesSection() {
   const services = [
